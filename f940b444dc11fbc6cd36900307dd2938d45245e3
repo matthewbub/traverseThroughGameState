@@ -1,0 +1,37 @@
+index.test.ts
+  fc1dbf45387d8769 12,18,22,25-27,30,33-35,38,41-43,46,48,51-53
+  54c9670c24163fc7 23-24,28-29,31-32,36-37,39-40,44-45,47,49-50,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.18",
+  "base_commit_sha": "f940b444dc11fbc6cd36900307dd2938d45245e3",
+  "prompts": {
+    "54c9670c24163fc7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d212a-1475-70c3-83b1-07f6f6cade30",
+        "model": "gpt-5.4"
+      },
+      "human_author": "matéo! <6matbub@gmail.com>",
+      "messages": [],
+      "total_additions": 17,
+      "total_deletions": 9,
+      "accepted_lines": 17,
+      "overriden_lines": 0
+    },
+    "fc1dbf45387d8769": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d212a-5803-7891-9490-4e47a4354fbf",
+        "model": "unknown"
+      },
+      "human_author": "matéo! <6matbub@gmail.com>",
+      "messages": [],
+      "total_additions": 28,
+      "total_deletions": 3,
+      "accepted_lines": 19,
+      "overriden_lines": 0
+    }
+  }
+}
