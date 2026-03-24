@@ -1,0 +1,23 @@
+index.ts
+  64184eb6c98fc5c2 31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.18",
+  "base_commit_sha": "ebc14e96ebfbe82ac45e0d1ea7b86e2d7c67d746",
+  "prompts": {
+    "64184eb6c98fc5c2": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "6a90428b-179b-4a93-83da-257b115d1857",
+        "model": "unknown"
+      },
+      "human_author": "matéo! <6matbub@gmail.com>",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    }
+  }
+}
